@@ -26,7 +26,7 @@ function HomePage() {
 
       <Button onClick={() => setModalOpen(true)}>Открыть модальное окно</Button>
 
-      <Modal open={modalOpen} onClose={() => setModalOpen(false)} title="Привет">
+      <Modal open={modalOpen} onClose={() => setModalOpen(false)} title="Окно">
         <p>модальное окно</p>
         <Button onClick={() => setModalOpen(false)}>Закрыть</Button>
       </Modal>
