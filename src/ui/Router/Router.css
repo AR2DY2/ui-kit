@@ -1,0 +1,10 @@
+.ui-link {
+  color: #06c;
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+}
+
+.ui-link:hover {
+  background: #eef4ff;
+}

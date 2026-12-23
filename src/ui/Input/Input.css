@@ -1,0 +1,34 @@
+.ui-input {
+  margin-bottom: 10px;
+}
+
+.ui-input__label {
+  display: block;
+  font-size: 13px;
+  margin-bottom: 3px;
+}
+
+.ui-input__field {
+  padding: 7px 9px;
+  border: 1px solid #999;
+  border-radius: 4px;
+  width: 100%;
+  box-sizing: border-box;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.ui-input__field:focus {
+  outline: none;
+  border-color: #06c;
+}
+
+.ui-input__field--error {
+  border-color: red;
+}
+
+.ui-input__error {
+  color: red;
+  font-size: 12px;
+  margin-top: 2px;
+}
