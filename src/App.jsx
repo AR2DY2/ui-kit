@@ -6,6 +6,7 @@ import { Pagination } from "./ui/Pagination/Pagination";
 import { Router, Link } from "./ui/Router/Router";
 import { createStore, useStore } from "./ui/store";
 import { YandexMap } from "./ui/other/YandexMap";
+import { UsersPage } from "./users/UsersPage";
 
 const appStore = createStore({
   user: null,
@@ -24,7 +25,6 @@ function HomePage() {
   return (
     <div>
       <h1>Главная</h1>
-
       <Button onClick={() => setModalOpen(true)}>Открыть модалку</Button>
       <Modal open={modalOpen} onClose={() => setModalOpen(false)} title="Привет">
         <p>Это модальное окно.</p>
@@ -65,12 +65,15 @@ export default function App() {
   return (
     <div style={{ fontFamily: "Arial, sans-serif", padding: 20, maxWidth: 800 }}>
       <nav style={{ marginBottom: 20 }}>
-        <Link to="/">Главная</Link> | <Link to="/map">Карта</Link>
+        <Link to="/">Главная</Link> |{" "}
+        <Link to="/map">Карта</Link> |{" "}
+        <Link to="/users">Пользователи</Link>
       </nav>
       <Router
         routes={[
           { path: "/", element: <HomePage /> },
           { path: "/map", element: <MapPage /> },
+          { path: "/users", element: <UsersPage /> },
         ]}
       />
     </div>

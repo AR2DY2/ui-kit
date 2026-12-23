@@ -1,0 +1,78 @@
+.users-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.users-input,
+.users-select {
+  padding: 6px 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: inherit;
+  background: #fff;
+}
+
+.users-input {
+  flex: 1;
+  min-width: 200px;
+}
+
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+}
+
+.user-card {
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  padding: 12px;
+}
+
+.user-card__avatar {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-card__name {
+  margin: 6px 0 2px;
+  font-weight: bold;
+}
+
+.user-card__meta {
+  margin: 0;
+  font-size: 13px;
+  color: #555;
+}
+
+.user-card__email {
+  margin: 2px 0 8px;
+  font-size: 12px;
+  color: #777;
+  word-break: break-all;
+}
+
+.users-empty {
+  padding: 20px 0;
+  color: #777;
+}
+
+.user-modal__avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-modal__name {
+  margin: 8px 0 4px;
+}
+
+.user-modal__row {
+  margin: 4px 0;
+}
